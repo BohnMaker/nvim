@@ -126,3 +126,23 @@ snippet singleton
 		~${1:Name}() {${6}}
 		${2}
 	};
+
+snippet Node
+	typedef struct ${1:Node }{
+		int data;
+		struct Node* pNext = NULL;
+	}Node_t, *pNode_t;
+
+snippet headlinklist
+	void ${1:headInsert}(pNode_t* ppHead, pNode_t* ppTail, int data) {
+		pNode_t pNew = (pNode_t)malloc(sizeof(Node_t));
+		memset(pNew, 0, sizeof(Node_t));
+		pNew->data = data;
+		if (*ppHead == NULL) {
+			*ppHead = pNew;
+			*ppTail = pNew;
+		} else {
+			pNew->pNext = *ppHead;
+			*ppHead = pNew;
+		}
+	}
