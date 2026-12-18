@@ -1,8 +1,8 @@
 <!-- SHIELDS / BADGES -->
 <p align="center">
-  <a href="https://github.com/BohnChen/nvim"><img src="https://img.shields.io/badge/Neovim-0.11%2B-blueviolet" alt="Neovim 0.11+"></a>
-  <a href="https://github.com/BohnChen/nvim"><img src="https://img.shields.io/badge/macOS-Apple_Silicon-brightgreen" alt="macOS Apple Silicon"></a>
-  <a href="https://github.com/BohnChen/nvim/blob/main/LICENSE"><img src="https://img.shields.io/github/license/BohnChen/nvim" alt="License"></a>
+  <a href="https://github.com/BohnMaker/nvim"><img src="https://img.shields.io/badge/Neovim-0.11%2B-blueviolet" alt="Neovim 0.11+"></a>
+  <a href="https://github.com/BohnMaker/nvim"><img src="https://img.shields.io/badge/macOS-Apple_Silicon-brightgreen" alt="macOS Apple Silicon"></a>
+  <a href="https://github.com/BohnMaker/nvim/blob/main/LICENSE"><img src="https://img.shields.io/github/license/BohnMaker/nvim" alt="License"></a>
 </p>
 
 <br />
